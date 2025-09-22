@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(30, 38%, 92%);
+    padding-top: 8%;
+}
+.middle{
+    
+    display: grid;
+    height: 10cm;
+    width: 14cm;
+    justify-self: center;
+    grid-template-columns: 7cm 7.7cm;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    border-radius: 10px;
+    position: sticky;
+    background-color:  hsl(0, 0%, 100%);
+}
+#i1{
+    
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.left{
+    grid-row: span 5;
+
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    
+    position: relative;
+    right: 0.2cm;
+    z-index: -1;
+}
+#r1{
+    position: relative;
+    left: 0.8cm;
+    top: 0.5cm;
+    font-family: 'Montserrat';
+    font-weight: 500;
+    color:  hsl(228, 12%, 48%);
+    font-size:small;
+}
+#r2{
+    position: relative;
+    right: 1cm;
+    font-size: xx-large;
+    top: 0.9cm;
+   
+}
+#r2>pre{
+     font-family:'Fraunces';
+    font-weight:700; 
+    line-height: 0.8cm;
+}
+#r3{
+    position: relative;
+    right: 0.15cm;
+    top: 0.7cm;
+    
+}
+#r3>pre{
+    font-family: 'Montserrat';
+    font-weight: 350;
+    font-size: 12.5px;
+    line-height: 0.55cm;
+}
+#r4{
+    position: relative;
+    left: 0.8cm;
+    top: 0.7cm;
+}
+#r41{
+    font-family:'Fraunces';
+    font-weight: 900;
+    font-size: 1.5rem;
+    color:  hsl(158, 36%, 37%);
+}
+#r42{
+    font-size: small;
+    position: relative;
+    bottom: 0.1cm;
+    left: 0.3cm;
+    color:  hsl(228, 12%, 48%);
+}
+#r5{
+    position: relative;
+    left: 0.75cm;
+    top: 1.2cm;
+}
+button:hover{
+    background-color: hsl(158, 42%, 18%);
+    cursor: pointer;
+}
+button{
+    width: 5.5cm;
+    height: 1.1cm;
+    border-radius: 4px;
+    border: 0px;
+    color: white;
+    background-color: hsl(158, 36%, 37%);
+    font-family:'Montserrat';
+}
+button::before{
+    content: url(images/icon-cart.svg);
+    position: relative;
+    top: 0.05cm;
+}
+#r51{
+    position: relative;
+    bottom: 0.07cm;
+    font-weight: 600;
+}
